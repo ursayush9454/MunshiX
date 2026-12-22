@@ -1,0 +1,7 @@
+.hero{position:relative;overflow:hidden;min-height:88vh}#net{position:absolute;inset:0;pointer-events:none}.copy>:not(canvas),.stage{position:relative}
+.typing{font-size:1.25rem}.typing b{color:var(--green);border-right:3px solid var(--gold);padding-right:3px}body.dark .typing b{color:var(--gold)}
+.scan{position:relative;overflow:hidden;background:var(--card);border-radius:14px;padding:14px 18px;margin:18px 30px 0;box-shadow:0 14px 34px #0003}
+.scan i{position:absolute;left:0;right:0;height:3px;background:#1f9d63;box-shadow:0 0 16px 5px #1f9d6366;animation:sweep 2s ease-in-out infinite}
+.scan span{display:block;height:6px;background:var(--soft);border-radius:9px;margin-top:8px}.scan u{display:block;height:100%;background:var(--green);border-radius:9px;animation:fill 8s linear infinite}
+.t2{bottom:40px}.t1{top:30%}
+@keyframes sweep{0%{top:0}50%{top:100%}100%{top:0}}@keyframes fill{from{width:0}to{width:100%}}

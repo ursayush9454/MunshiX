@@ -1,0 +1,16 @@
+/* one centred 1200px column for every section */
+:root{--side:max(5%,calc((100% - 1200px)/2))}
+main>section,#detail>section{padding:72px var(--side)}
+main>section.hero{padding:24px max(4%,calc((100% - 1380px)/2)) 40px}
+main section h2{max-width:760px;margin-inline:auto;text-align:center}.js h2.reveal{margin-inline:auto}h2.show::after{margin-inline:auto}
+.intro{margin:-12px auto 36px;text-align:center}
+.grid{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}#list{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.faq,.wide table,.policy article,.tabs{max-width:860px;margin-inline:auto}.tabs{justify-content:center;margin-bottom:24px}.policy>p:last-child{text-align:center}
+#q,#faqq{display:block;margin:0 auto 20px}.chips,.switch{justify-content:center}.switch{display:flex;width:fit-content;margin-inline:auto}
+#why h2{text-align:left;margin-inline:0}#why h2.show::after{margin-inline:0}
+main>section.cta{margin:0 var(--side) 64px;padding:44px 48px}.cta h2{margin:0!important;text-align:left!important}
+main>.trust{margin:0 var(--side)}
+/* compact hero dashboard */
+.hero{min-height:calc(100vh - 90px)}.dash{margin-inline:auto}.bars{height:92px}.panel li{padding:4px 0}
+.stage .scan{margin-top:14px;padding:9px 16px;font-size:.85rem}.t1{top:-22px;right:-8px}.t2{left:0;bottom:44px}
+@media(max-width:600px){main>section,#detail>section{padding-block:48px}main>section.cta{padding:32px 24px}}

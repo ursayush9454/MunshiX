@@ -1,0 +1,31 @@
+// Features yahan edit karein: [id, icon, category, title, summary, points]
+const FEATURES=[
+['bills','🤖','AI','AI Smart Bill Processing','Invoices read automatically for you to verify.','Automatic invoice reading|GSTIN and HSN extraction|Tax calculation checks|Duplicate detection|Approval workflow'],
+['whatsapp','💬','AI','WhatsApp Automation','Collect bills and send reminders on WhatsApp.','Receive client bills|Identify the client|Process documents|Automated compliance reminders'],
+['clients','👥','Practice','Multi-Client Management','A separate, clean record for every client.','Multiple clients and GSTINs|Contact details|Client tax settings|Individual financial records'],
+['gst','🧾','GST','GST Management','Return preparation in one place.','GSTR-1 JSON generation|B2B, B2CL and B2CS|GSTR-3B summaries|HSN summaries|Credit and debit notes'],
+['reco','🔁','GST','GSTR-2B Reconciliation','See differences between books and GSTR-2B quickly.','Invoice matching|Difference identification|Missing purchase records'],
+['books','📒','Accounting','Complete Accounting & Books','From double entry to balance sheet.','Ledgers and journals|Sales and purchase registers|Receipts and payments|Trial balance|P&L and balance sheet'],
+['tax','🧮','Accounting','Smart Tax Engine','Tax working and calculations.','TDS, PF and ESI|Advance Tax|ITR self-assessment|GST cash liability'],
+['calendar','📅','Practice','Compliance Calendar','Keep track of statutory due dates.','GST, TDS, PF and ESI|ITR, ROC and LLP|WhatsApp reminders'],
+['hsn','📦','Accounting','Items & HSN Management','Item-wise records and HSN search.','HSN/SAC master search|Item-wise register|Quantity, rates and taxes|Excel export'],
+['tally','🔗','Accounting','Tally Integration','Take your data into Tally.','Masters export|Voucher export|XML format for Tally import'],
+['team','🧑‍💼','Practice','Team & Staff Management','Give your team the right access.','Multiple staff logins|Separate CA firm accounts|Role-based access'],
+['billing','💳','Platform','Subscription & Billing','Manage your plan and limits.','Free trial|Plans and add-ons|Bill and login limits|Upgrade requests'],
+['security','🔒','Platform','Security & Data Protection','Keep your firm’s data safe.','Secure authentication|Firm-wise data isolation|Session security|Encrypted backups|Access controls'],
+['admin','📊','Platform','Super Admin Dashboard','Full control of the platform.','Manage CA firms|Plans and subscriptions|WhatsApp usage|AI processing costs|Business margins']];
+const MORE={
+bills:'When a client’s bill arrives, the invoice number, date, GSTIN, HSN and tax are read. After calculation and duplicate checks it comes up for approval, so your team checks instead of typing.',
+whatsapp:'Clients use the app they already have. The bill is linked to the client and processed, and reminders for pending documents or due dates go through the same channel.',
+clients:'Each client’s GSTINs, contacts, tax settings and financial records stay separate, so data never mixes and staff find the right information quickly.',
+gst:'GSTR-1 JSON and GSTR-3B summary are prepared from approved data. B2B, B2CL, B2CS, HSN and credit/debit notes are shown separately for you to verify before filing.',
+reco:'Purchases in your books are matched with GSTR-2B. You get a list of missing or different invoices, which makes supplier follow-up easier.',
+books:'Ledgers, registers, receipts, payments and journals run on double entry. The same entries build your trial balance, P&L and balance sheet.',
+tax:'TDS, PF, ESI, Advance Tax, ITR self-assessment and GST cash liability working in one place. A CA should verify final figures before filing.',
+calendar:'GST, TDS, PF, ESI, ITR, ROC and LLP dates are tracked, and WhatsApp reminders help clients send documents on time.',
+hsn:'Search the HSN/SAC master, see item-wise quantity, rate and tax, and export to Excel when needed.',
+tally:'Firms that keep final books in Tally can export masters and vouchers as XML and import them.',
+team:'Every staff member gets their own login and role. Separate CA firm accounts keep each firm’s data apart.',
+billing:'Start with a trial, choose a plan and add-ons, and watch your bill and login limits. Send an upgrade request when you need more.',
+security:'Secure authentication, session security, firm-wise data isolation, access controls and encrypted backups help protect client data.',
+admin:'The platform team manages CA firms, plans and subscriptions, and monitors WhatsApp usage, AI processing costs and margins.'};

@@ -1,0 +1,6 @@
+footer{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr 1.4fr;gap:36px;padding:64px var(--side) 0;background:linear-gradient(160deg,#08261b,#041009);color:#c4d6cc;border-top:3px solid var(--gold);font-size:.92rem}
+footer .logo{color:#fff}.fbrand p{margin:10px 0 20px;max-width:280px}.fbrand .btn{padding:9px 20px}
+.fcol h4{color:#fff;font-size:1rem;margin-bottom:14px}.fcol a{display:block;width:fit-content;padding:5px 0;transition:color .2s,translate .2s}.fcol a:hover{color:var(--gold);translate:4px 0}.fcol p{padding-top:5px}
+.fbar{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:16px;padding:20px 0;border-top:1px solid #ffffff1f;font-size:.82rem}.fbar a{color:var(--gold);font-weight:600}
+@media(max-width:1000px){footer{grid-template-columns:1fr 1fr 1fr}.fbrand{grid-column:1/-1}}
+@media(max-width:600px){footer{grid-template-columns:1fr 1fr}.fcol:nth-of-type(5){grid-column:1/-1}}
