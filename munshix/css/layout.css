@@ -14,3 +14,17 @@ main>.trust{margin:0 var(--side)}
 .hero{min-height:calc(100vh - 90px)}.dash{margin-inline:auto}.bars{height:92px}.panel li{padding:4px 0}
 .stage .scan{margin-top:14px;padding:9px 16px;font-size:.85rem}.t1{top:-22px;right:-8px}.t2{left:0;bottom:44px}
 @media(max-width:600px){main>section,#detail>section{padding-block:48px}main>section.cta{padding:32px 24px}}
+
+/* policy pages use the full screen */
+main>section.policy{max-width:none;margin:0;padding:48px 4% 72px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px;align-items:stretch}
+.policy article{max-width:none;margin:0}.policy>.tabs,.policy>p:last-child{grid-column:1/-1;max-width:none}
+
+/* full-width layout on every page */
+:root{--side:4%}
+main section h2,.intro,.more,.faq,.wide table,.plans{max-width:none}
+.band p{max-width:900px}
+.faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:12px;align-items:start}.faq details{margin:0}
+.wide table{width:100%}td{width:25%}
+#why{grid-template-columns:1.6fr 1fr}
+@media(max-width:800px){#why{grid-template-columns:1fr}}
+.grid:not(#list){display:flex;flex-wrap:wrap}.grid:not(#list)>*{flex:1 1 250px}

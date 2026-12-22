@@ -4,11 +4,11 @@ document.documentElement.classList.add('js');
 
 addEventListener('scroll',()=>$('#nav').classList.toggle('stuck',scrollY>10));
 $('#menu').onclick=e=>e.currentTarget.setAttribute('aria-expanded',$('#nav nav').classList.toggle('open'));
-$$('#nav nav a').forEach(a=>{if(a.pathname===location.pathname)a.setAttribute('aria-current','page')});
+$$('#nav nav a').forEach(a=>{if(a.pathname===location.pathname.replace(/(.)\/$/,'$1'))a.setAttribute('aria-current','page')});
 $$('nav a').forEach(a=>a.onclick=()=>$('#nav nav').classList.remove('open'));
 
 // dynamic features (data.js se)
-const card=f=>`<a class="card reveal" href="feature.html?id=${f[0]}"><i>${f[1]}</i><h3>${f[3]}</h3><p>${f[4]}</p></a>`;
+const card=f=>`<a class="card reveal" href="/feature?id=${f[0]}"><i>${f[1]}</i><h3>${f[3]}</h3><p>${f[4]}</p></a>`;
 const list=$('#list');let cat='All';
 function draw(){const q=($('#q')?.value||'').toLowerCase();
   const r=FEATURES.filter(f=>(cat==='All'||f[2]===cat)&&f.join(' ').toLowerCase().includes(q)).slice(0,+list.dataset.limit||99);
