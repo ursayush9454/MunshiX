@@ -2,26 +2,26 @@
 a.card,#detail .card{position:relative;isolation:isolate}
 .js a.card.reveal,.js #detail .card.reveal{translate:none;transition:transform .3s,border-color .3s}
 .js a.card.show,.js #detail .card.show{animation:print 1.1s cubic-bezier(.6,0,.3,1) backwards}
-a.card::after,#detail .card::after{content:'';position:absolute;left:0;right:0;top:100%;height:3px;background:#1fbf74;box-shadow:0 0 18px 6px #1fbf7466;opacity:0;pointer-events:none}
+a.card::after,#detail .card::after{content:'';position:absolute;left:0;right:0;top:100%;height:3px;background:#089a36;box-shadow:0 0 18px 6px #089a3666;opacity:0;pointer-events:none}
 .js a.card.show::after,.js #detail .card.show::after{animation:laser 1.1s cubic-bezier(.6,0,.3,1) backwards}
 .js .card.show i{animation:pop .5s .9s backwards}
 .card:nth-child(4n+2),.card:nth-child(4n+2)::after{animation-delay:.15s!important}.card:nth-child(4n+3),.card:nth-child(4n+3)::after{animation-delay:.3s!important}.card:nth-child(4n),.card:nth-child(4n)::after{animation-delay:.45s!important}
-a.card::before{content:'';position:absolute;inset:0;z-index:-1;border-radius:inherit;background:radial-gradient(220px at var(--x,50%) var(--y,50%),#f2c14e55,transparent 70%);opacity:0;transition:opacity .3s}a.card:hover::before{opacity:1}
+a.card::before{content:'';position:absolute;inset:0;z-index:-1;border-radius:inherit;background:radial-gradient(220px at var(--x,50%) var(--y,50%),#ff8a1455,transparent 70%);opacity:0;transition:opacity .3s}a.card:hover::before{opacity:1}
 @keyframes print{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
 @keyframes laser{0%{top:0;opacity:1}90%{opacity:1}100%{top:100%;opacity:0}}
 @keyframes pop{from{scale:0;rotate:-40deg}60%{scale:1.35}}
 
 /* wahi scan poori site par */
-.beam{position:fixed;left:0;right:0;top:0;height:3px;z-index:30;background:#1fbf74;box-shadow:0 0 24px 8px #1fbf7455;pointer-events:none;animation:laser 1.2s ease-in forwards}
+.beam{position:fixed;left:0;right:0;top:0;height:3px;z-index:30;background:#089a36;box-shadow:0 0 24px 8px #089a3655;pointer-events:none;animation:laser 1.2s ease-in forwards}
 .intro{max-width:720px;margin:-12px 0 32px}
 .js .plan.reveal,.js .steps li.reveal,.js details.reveal,.js .box.reveal,.js blockquote.reveal,.js .trust.reveal{translate:none}
 .js .plan.show,.js .steps li.show,.js details.show,.js .box.show,.js blockquote.show,.js .trust.show{animation:sheet 1.1s cubic-bezier(.6,0,.3,1) backwards}
 .js h2.reveal{translate:none;width:fit-content;position:relative}.js h2.show{animation:ink 1s ease backwards}
-h2.show::after{content:'';display:block;width:100%;height:3px;margin-top:8px;border-radius:3px;background:linear-gradient(90deg,#1fbf74,var(--gold),transparent);transform-origin:left;animation:rule 1.2s .5s backwards}
-.plan.show::after{content:'✓';position:absolute;right:18px;top:18px;width:42px;height:42px;display:grid;place-items:center;border:3px double #1f9d63;border-radius:50%;color:#1f9d63;rotate:-12deg;animation:stamp .5s 1s backwards}
+h2.show::after{content:'';display:block;width:100%;height:3px;margin-top:8px;border-radius:3px;background:linear-gradient(90deg,#089a36,var(--gold),transparent);transform-origin:left;animation:rule 1.2s .5s backwards}
+.plan.show::after{content:'✓';position:absolute;right:18px;top:18px;width:42px;height:42px;display:grid;place-items:center;border:3px double #089a36;border-radius:50%;color:#089a36;rotate:-12deg;animation:stamp .5s 1s backwards}
 .steps li:nth-child(2){animation-delay:.2s}.steps li:nth-child(3){animation-delay:.4s}.steps li:nth-child(4){animation-delay:.6s}.steps li:nth-child(5){animation-delay:.8s}
 .js tr.reveal{translate:none}.js tr.show{animation:ink .9s backwards}
-.wide{overflow-x:auto}table{width:100%;max-width:760px;border-collapse:collapse;background:var(--card);border-radius:14px}td{padding:14px 18px;border-bottom:1px solid #0d5c3a22}tr:first-child,td:first-child{font-weight:800}
+.wide{overflow-x:auto}table{width:100%;max-width:760px;border-collapse:collapse;background:var(--card);border-radius:14px}td{padding:14px 18px;border-bottom:1px solid #00235b22}tr:first-child,td:first-child{font-weight:800}
 @keyframes sheet{from{clip-path:inset(-30px -30px 100% -30px)}to{clip-path:inset(-30px)}}
 @keyframes ink{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
 @keyframes rule{from{scale:0 1}}

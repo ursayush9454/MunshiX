@@ -1,4 +1,4 @@
-.band{background:linear-gradient(120deg,#06241a,#0d5c3a,#06241a);background-size:200%;animation:shine 9s linear infinite alternate;color:#fff;text-align:center}.band p{max-width:640px;margin:auto}
+.band{background:linear-gradient(120deg,#001336,#00235b,#001336);background-size:200%;animation:shine 9s linear infinite alternate;color:#fff;text-align:center}.band p{max-width:640px;margin:auto}
 .band h1{margin:0 0 12px}a.card{display:block}.more{text-align:center;margin:28px}h2.rel{margin-top:56px}
 input[type=search]{width:100%;max-width:520px;padding:14px 20px;border-radius:40px;border:2px solid var(--gold);background:var(--card);color:var(--ink);font:inherit;margin-bottom:20px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}.chips button{padding:6px 18px;border-radius:30px;border:1px solid var(--gold);background:var(--card)}

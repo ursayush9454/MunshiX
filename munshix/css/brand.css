@@ -1,0 +1,5 @@
+#nav .logo{display:flex;align-items:center;gap:8px}#nav .logo img:first-child{height:34px}#nav .logo img:last-child{height:24px}
+#nav .btn.gold,.hero .btn.green:hover{color:#0a1c3f}
+.flogo{display:inline-block;background:#fff;padding:14px 18px;border-radius:16px}.flogo img{display:block;width:170px}
+.more{max-width:760px;margin-inline:auto}.price small{margin-left:4px}.plans{max-width:760px;margin-inline:auto}
+.switch{flex-wrap:wrap;justify-content:center}

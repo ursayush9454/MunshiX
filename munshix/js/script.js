@@ -38,7 +38,7 @@ if(!calm)$$('[data-count]').forEach(el=>{
 
 // 3D tilt on dashboard
 const stage=$('.stage'),dash=$('#dash');
-if(!calm){
+if(!calm&&stage){
   stage.onmousemove=e=>{const r=stage.getBoundingClientRect();
     dash.style.transform=`rotateY(${-6+((e.clientX-r.left)/r.width-.5)*10}deg) rotateX(${(.5-(e.clientY-r.top)/r.height)*7}deg)`};
   stage.onmouseleave=()=>dash.style.transform='';
@@ -48,10 +48,10 @@ if(!calm){
 const steps=$$('.steps li');let n=0;
 if(!calm)setInterval(()=>{steps.forEach((s,i)=>s.classList.toggle('active',i===n));n=(n+1)%steps.length},1400);
 
-// monthly / yearly pricing
+// plan duration
 $$('.switch button').forEach(b=>b.onclick=()=>{
   $$('.switch button').forEach(x=>x.classList.toggle('on',x===b));
-  $$('[data-m]').forEach(p=>p.textContent=Number(p.dataset[b.dataset.p]).toLocaleString('en-IN'));
+  $$('[data-m1]').forEach(el=>el.textContent=el.dataset[b.dataset.p]);
 });
 
 // FAQ search
@@ -77,7 +77,7 @@ if($('#type')&&!calm){
   const size=()=>{cv.width=cv.parentElement.parentElement.clientWidth;cv.height=cv.parentElement.parentElement.clientHeight;
     dots=Array.from({length:Math.min(60,cv.width/20)},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,a:Math.random()-.5,b:Math.random()-.5}))};
   size();addEventListener('resize',size);
-  (function loop(){x.clearRect(0,0,cv.width,cv.height);x.fillStyle=x.strokeStyle='#1f9d63';
+  (function loop(){x.clearRect(0,0,cv.width,cv.height);x.fillStyle=x.strokeStyle='#089a36';
     dots.forEach((p,n)=>{p.x+=p.a*.6;p.y+=p.b*.6;if(p.x<0||p.x>cv.width)p.a*=-1;if(p.y<0||p.y>cv.height)p.b*=-1;
       x.globalAlpha=.5;x.fillRect(p.x,p.y,3,3);
       dots.slice(n+1).forEach(q=>{const d=Math.hypot(p.x-q.x,p.y-q.y);if(d<110){x.globalAlpha=(1-d/110)*.3;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}})});

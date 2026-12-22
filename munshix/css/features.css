@@ -1,4 +1,4 @@
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
-.card{background:var(--card);padding:24px;border-radius:16px;border:1px solid #0d5c3a22}
+.card{background:var(--card);padding:24px;border-radius:16px;border:1px solid #00235b22}
 .card i{font-style:normal;font-size:2rem;display:inline-block;transition:transform .3s}.card h3{font-size:1.05rem;margin:8px 0}.card p{font-size:.9rem}
 .js .card.show:hover{transform:translateY(-8px);border-color:var(--gold)}.card:hover i{transform:scale(1.2) rotate(-8deg)}

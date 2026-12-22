@@ -1,13 +1,15 @@
 // Features yahan edit karein: [id, icon, category, title, summary, points]
 const FEATURES=[
-['bills','🤖','AI','AI Smart Bill Processing','Invoices read automatically for you to verify.','Automatic invoice reading|GSTIN and HSN extraction|Tax calculation checks|Duplicate detection|Approval workflow'],
-['whatsapp','💬','AI','WhatsApp Automation','Collect bills and send reminders on WhatsApp.','Receive client bills|Identify the client|Process documents|Automated compliance reminders'],
+['bills','🤖','AI','AI Smart Bill Processing','Invoices read automatically for you to verify.','Automatic invoice reading|GSTIN and HSN extraction|Tax calculation checks|Duplicate detection|Red flag for total mismatch, wrong GSTIN and IGST or CGST|Original bill and entry side by side|Approval workflow'],
+['whatsapp','💬','AI','WhatsApp Automation','Collect bills and send reminders on WhatsApp.','Receive client bills on your firm’s own number|Client identified by phone number|Instant “bill received” reply|Process documents|Automated compliance reminders'],
 ['clients','👥','Practice','Multi-Client Management','A separate, clean record for every client.','Multiple clients and GSTINs|Contact details|Client tax settings|Individual financial records'],
-['gst','🧾','GST','GST Management','Return preparation in one place.','GSTR-1 JSON generation|B2B, B2CL and B2CS|GSTR-3B summaries|HSN summaries|Credit and debit notes'],
-['reco','🔁','GST','GSTR-2B Reconciliation','See differences between books and GSTR-2B quickly.','Invoice matching|Difference identification|Missing purchase records'],
+['gst','🧾','GST','GST Management','Return preparation in one place.','GSTR-1 JSON generation|B2B, B2CL and B2CS|GSTR-3B summaries|HSN summaries|Credit and debit notes linked to the original bill'],
+['reco','🔁','GST','GSTR-2B Reconciliation','See differences between books and GSTR-2B quickly.','Invoice matching|Difference identification|Matched, only in books and only in 2B status'],
 ['books','📒','Accounting','Complete Accounting & Books','From double entry to balance sheet.','Ledgers and journals|Sales and purchase registers|Receipts and payments|Trial balance|P&L and balance sheet'],
+['bank','🏦','Accounting','Bank Statement Import','Bring bank entries into the books.','Upload a statement|Add entries to the books'],
+['soon','🎙️','Platform','Coming Soon','Features that are on the way.','Voice Munshi: ask questions by voice|Client question bot|Panel with your firm’s name and logo'],
 ['tax','🧮','Accounting','Smart Tax Engine','Tax working and calculations.','TDS, PF and ESI|Advance Tax|ITR self-assessment|GST cash liability'],
-['calendar','📅','Practice','Compliance Calendar','Keep track of statutory due dates.','GST, TDS, PF and ESI|ITR, ROC and LLP|WhatsApp reminders'],
+['calendar','📅','Practice','Compliance Calendar','Keep track of statutory due dates.','GST, TDS, PF and ESI|ITR, ROC and LLP|WhatsApp reminders, days chosen by you|Advance Tax with amounts|Mark returns as filed'],
 ['hsn','📦','Accounting','Items & HSN Management','Item-wise records and HSN search.','HSN/SAC master search|Item-wise register|Quantity, rates and taxes|Excel export'],
 ['tally','🔗','Accounting','Tally Integration','Take your data into Tally.','Masters export|Voucher export|XML format for Tally import'],
 ['team','🧑‍💼','Practice','Team & Staff Management','Give your team the right access.','Multiple staff logins|Separate CA firm accounts|Role-based access'],
@@ -15,6 +17,8 @@ const FEATURES=[
 ['security','🔒','Platform','Security & Data Protection','Keep your firm’s data safe.','Secure authentication|Firm-wise data isolation|Session security|Encrypted backups|Access controls'],
 ['admin','📊','Platform','Super Admin Dashboard','Full control of the platform.','Manage CA firms|Plans and subscriptions|WhatsApp usage|AI processing costs|Business margins']];
 const MORE={
+bank:'Upload a bank statement and add its entries to your client’s books, alongside the entries from approved bills.',
+soon:'These features are not available yet. They are planned for a future update.',
 bills:'When a client’s bill arrives, the invoice number, date, GSTIN, HSN and tax are read. After calculation and duplicate checks it comes up for approval, so your team checks instead of typing.',
 whatsapp:'Clients use the app they already have. The bill is linked to the client and processed, and reminders for pending documents or due dates go through the same channel.',
 clients:'Each client’s GSTINs, contacts, tax settings and financial records stay separate, so data never mixes and staff find the right information quickly.',
