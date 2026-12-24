@@ -15,11 +15,11 @@ mark{font-size:.64rem;padding:3px 9px;border-radius:20px;min-width:62px;text-ali
 .t1{right:-8px;top:-22px}.t2{left:-18px;bottom:60px}.stage .scan{max-width:420px;margin:22px auto 0}
 .policy{max-width:860px;margin:auto}.policy article{background:var(--card);padding:20px 24px;border-radius:14px;margin-bottom:12px;border-left:4px solid var(--gold)}.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}.tabs a{border:1px solid var(--gold);padding:6px 18px;border-radius:30px}
 @keyframes grow{from{scale:1 0}}@keyframes spark{from{stroke-dashoffset:120}}
-@media(max-width:800px){.dash{grid-template-columns:1fr}.dash aside,.find,.toast{display:none}.kpis{grid-template-columns:1fr 1fr}.mid,.low{grid-template-columns:1fr}}
+@media(max-width:600px){.dash{grid-template-columns:1fr}.dash aside,.find,.toast{display:none}.kpis{grid-template-columns:1fr 1fr}.mid,.low{grid-template-columns:1fr}}
 
 /* hero: text left, dashboard right */
 .hero{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);text-align:left;gap:36px;min-height:calc(100vh - 90px)}
 .hero h1{font-size:clamp(2rem,3.3vw,3.2rem)}.hero .copy>p{margin-inline:0}.typing{min-height:2em}
 .stage{min-width:0}.dash{transform:rotateY(-6deg)}
-@media(min-width:801px){.dash{width:880px}}
+@media(min-width:601px){.dash{width:880px}}
 @media(max-width:1000px){.hero{grid-template-columns:minmax(0,1fr)}}

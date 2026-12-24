@@ -1,14 +1,15 @@
+const ROOT=new URL('../',document.currentScript.src).href; // site jis folder me ho
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 document.documentElement.classList.add('js');
 
 addEventListener('scroll',()=>$('#nav').classList.toggle('stuck',scrollY>10));
 $('#menu').onclick=e=>e.currentTarget.setAttribute('aria-expanded',$('#nav nav').classList.toggle('open'));
-$$('#nav nav a').forEach(a=>{if(a.pathname===location.pathname.replace(/(.)\/$/,'$1'))a.setAttribute('aria-current','page')});
+$$('#nav nav a').forEach(a=>{if(a.pathname===location.pathname)a.setAttribute('aria-current','page')});
 $$('nav a').forEach(a=>a.onclick=()=>$('#nav nav').classList.remove('open'));
 
 // dynamic features (data.js se)
-const card=f=>`<a class="card reveal" href="/feature?id=${f[0]}"><i>${f[1]}</i><h3>${f[3]}</h3><p>${f[4]}</p></a>`;
+const card=f=>`<a class="card reveal" href="${ROOT}feature/?id=${f[0]}"><i>${f[1]}</i><h3>${f[3]}</h3><p>${f[4]}</p></a>`;
 const list=$('#list');let cat='All';
 function draw(){const q=($('#q')?.value||'').toLowerCase();
   const r=FEATURES.filter(f=>(cat==='All'||f[2]===cat)&&f.join(' ').toLowerCase().includes(q)).slice(0,+list.dataset.limit||99);
@@ -88,5 +89,9 @@ if($('#type')&&!calm){
 addEventListener('pointermove',e=>{const c=e.target.closest?.('a.card');if(!c)return;
   const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')});
 
-// scale the dashboard to fit its hero column
-if($('#dash')){const fit=()=>{$('#dash').style.zoom=innerWidth>800?Math.max(.5,Math.min(.94,($('.stage').clientWidth-30)/880,(innerHeight-210)/640)):1};fit();addEventListener('resize',fit)}
+// scale the dashboard to fit its space (phones get the simple layout from CSS)
+if($('#dash')){const side=matchMedia('(min-width:1101px) and (orientation:landscape)');
+  const fit=()=>{let z=1;if(innerWidth>600){z=Math.min(1,$('.stage').clientWidth/896);
+    if(side.matches)z=Math.min(.94,z,Math.max(.5,(innerHeight-130)/640));}
+    $('#dash').style.zoom=z};
+  fit();addEventListener('resize',fit);}
